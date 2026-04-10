@@ -65,7 +65,7 @@
 
 ## 📫 Connect with Me
 
-* 💼 LinkedIn: https://www.linkedin.com/in/linkedin.com/in/shaleena-samadhushi-b73272402
+* 💼 LinkedIn:linkedin.com/in/shaleena-samadhushi-b73272402
 * 📧 Email: shaleenasamadhushi7@gmail.com
 
 
