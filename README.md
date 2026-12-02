@@ -1,6 +1,6 @@
-# Hi 👋, I'm Shaleena Samadhushi
+# Hi, I'm Shaleena Samadhushi
 
-### Full-Stack Software Engineering Intern | IT Undergraduate at SLIIT 🇱🇰
+### Full-Stack Software Engineering Intern | IT Undergraduate at SLIIT 
 
 I'm an Information Technology undergraduate passionate about software engineering, web development, mobile application development, and building real-world applications.
 
@@ -8,18 +8,18 @@ Currently working as a **Full-Stack Software Engineering Intern at CeylonX Corpo
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 BSc (Hons) in Information Technology Undergraduate at SLIIT
-- 💼 Currently working as a Full-Stack Software Engineering Intern at CeylonX Corporation
-- 🌱 Continuously learning and improving my software development skills
-- 💻 Interested in Web Development, Mobile App Development, and Backend Engineering
-- 🚀 Passionate about building practical and user-friendly applications
-- 📍 Based in Sri Lanka
+- BSc (Hons) in Information Technology Undergraduate at SLIIT
+- Currently working as a Full-Stack Software Engineering Intern at CeylonX Corporation
+- Continuously learning and improving my software development skills
+- Interested in Web Development, Mobile App Development, and Backend Engineering
+- Passionate about building practical and user-friendly applications
+- Based in Sri Lanka
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
 - Java
@@ -57,23 +57,23 @@ Currently working as a **Full-Stack Software Engineering Intern at CeylonX Corpo
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🚌 Smart Intercity Bus Management System
+### Smart Intercity Bus Management System
 A mobile application designed to improve intercity transportation management and user experience.
 
-### 🛍️ LuxeWear – E-Commerce Mobile Application
+### LuxeWear – E-Commerce Mobile Application
 A fashion e-commerce application developed using Flutter and Firebase, featuring authentication, product browsing, shopping cart, wishlist, and order management.
 
-### 💊 Pharmacy Management System
+### Pharmacy Management System
 A web-based system designed to manage pharmacy operations, inventory, and stock information.
 
-### 🎂 BakeHub – Cake Customization Platform
+### BakeHub – Cake Customization Platform
 A cake ordering platform concept featuring cake customization, AI-powered design generation, and order management.
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Advanced JavaScript
 - Data Structures & Algorithms
@@ -83,7 +83,7 @@ A cake ordering platform concept featuring cake customization, AI-powered design
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaleena2004&show_icons=true&theme=tokyonight)
 
@@ -91,12 +91,12 @@ A cake ordering platform concept featuring cake customization, AI-powered design
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/shaleena-samadhushi-b73272402/
-- 🌐 Portfolio: https://shaleena-portfolio.netlify.app
-- 💻 GitHub: https://github.com/shaleena2004
+- LinkedIn: https://www.linkedin.com/in/shaleena-samadhushi-b73272402/
+- Portfolio: https://shaleena-portfolio.netlify.app
+- GitHub: https://github.com/shaleena2004
 
 ---
 
-⭐ *Always learning, building, and growing as a Software Engineer.*
+ *Always learning, building, and growing as a Software Engineer.*
